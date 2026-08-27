@@ -60,6 +60,7 @@ document.querySelector("#contact-form")?.addEventListener("submit", (event) => {
 });
 
 document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = new Date().getFullYear(); });
+if (window.lucide) window.lucide.createIcons({ strokeWidth: 1.8 });
 calculate();
 tickRates();
 if (document.querySelector("[data-rate]")) setInterval(tickRates, 5000);
